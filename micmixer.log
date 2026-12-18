@@ -1,0 +1,26 @@
+22:55:02 INFO micmixer: [1/5] Preparing audio backend
+22:55:02 INFO micmixer: [2/5] Creating virtual mic
+22:55:02 INFO micmixer.virtual_mic: Virtual mic enabled (3 VB-CABLE endpoints)
+22:55:02 INFO micmixer: [3/5] Opening window
+22:55:02 INFO micmixer: [4/5] Loading devices
+22:55:02 INFO micmixer.gui:   listing microphones
+22:55:02 INFO micmixer.devices: Using host API: Windows WASAPI
+22:55:02 INFO micmixer.gui:   listing outputs for [Output] sources
+22:55:02 INFO micmixer.gui:   found 11 sources, 8 outputs
+22:55:02 INFO micmixer: [5/5] Window ready; opening audio outputs next. If the app closes without an error, see C:\Users\xilef\OneDrive\Bureau\Mixer\mic_mixer\micmixer.log
+22:55:03 INFO micmixer.gui:   opening audio outputs (if the app closes without an error, see micmixer.log)
+22:55:03 INFO micmixer.gui:   opening monitor output: Speakers (BlackShark V3 XBOX - Game)
+22:55:03 INFO micmixer.devices:     open #32 'Speakers (BlackShark V3 XBOX - Game)' attempt 1/2: 2 ch, 48000 Hz, auto_convert
+22:55:03 INFO micmixer.devices:     open #32 OK
+22:55:03 INFO micmixer.gui:   monitor output opened OK
+22:55:03 INFO micmixer.gui:   opening virtual mic feed: CABLE Input (VB-Audio Virtual Cable)
+22:55:03 INFO micmixer.devices:     open #38 'CABLE Input (VB-Audio Virtual Cable)' attempt 1/2: 2 ch, 48000 Hz, auto_convert
+22:55:03 INFO micmixer.devices:     open #38 OK
+22:55:03 INFO micmixer.engine: Virtual mic feed: device 38, 48000 Hz, 2 ch, latency 0.022 s
+22:55:03 INFO micmixer.gui:   virtual mic feed opened OK
+22:55:07 INFO micmixer.devices:     open #45 'Microphone (BlackShark V3 XBOX - Chat)' attempt 1/2: 1 ch, 48000 Hz, auto_convert
+22:55:07 INFO micmixer.devices:     open #45 OK
+22:55:07 INFO micmixer.engine: Added mic Microphone (BlackShark V3 XBOX - Chat)
+22:55:07 INFO micmixer.gui:   listing microphones
+22:55:07 INFO micmixer.gui:   listing outputs for [Output] sources
+22:55:07 INFO micmixer.gui:   found 11 sources, 8 outputs

@@ -1,0 +1,5 @@
+sounddevice>=0.4.6
+numpy>=1.24
+comtypes>=1.2; sys_platform == "win32"     # show/hide + rename the VB-CABLE virtual mic
+PyAudioWPatch>=0.2.12; sys_platform == "win32"  # capture output devices ("what you hear"), WASAPI loopback
+soundcard>=0.4.3; sys_platform == "win32"      # fallback for [Output] capture if PyAudioWPatch is missing
